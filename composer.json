@@ -1,0 +1,15 @@
+{
+  "name": "vaga/vaga",
+  "description": "PHP library for the Vaga Link API.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+      {
+          "name": "Emerson Laurentino",
+          "email": "emerson@laurentino.co"
+      }
+  ],
+  "require": {
+      "php": ">=8.1"
+  }
+}
